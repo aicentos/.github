@@ -20,5 +20,15 @@ Aicentos 出品的桌面 AI Agent 客户端：一把 Key，跑遍所有大模型
 | [centfox-themes](https://github.com/aicentos/centfox-themes) | 主题包 |
 | [centfox-examples](https://github.com/aicentos/centfox-examples) | 插件开发示例 |
 | [homebrew-tap](https://github.com/aicentos/homebrew-tap) | Homebrew 安装渠道 |
+| [centcanvas](https://github.com/aicentos/centcanvas) | CentCanvas 无限画布（canvas.centfox.aicentos.com） |
+| [docs](https://github.com/aicentos/docs) | Aicentos 文档站（docs.aicentos.com） |
 
-构建未签名：macOS 需右键打开，Windows 可能弹 SmartScreen。
+## 快速开始
+
+```bash
+brew tap aicentos/tap && brew install --cask centfox   # macOS
+```
+
+Windows / Linux 安装包见[下载页](https://centfox.aicentos.com/download)。构建未签名：macOS 需右键打开，Windows 可能弹 SmartScreen。
+
+贡献前请读各仓库的 `CONTRIBUTING.md`；安全问题私下联系 aicentos.ai@gmail.com，不要公开提 Issue。

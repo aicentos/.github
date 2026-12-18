@@ -2,11 +2,29 @@ name: CI
 on:
   push:
     branches: [centfox]
+    paths:
+      - "profile/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "SECURITY.md"
+      - "CODE_OF_CONDUCT.md"
+      - "LICENSE"
+      - "scripts/**"
+      - ".github/**"
   pull_request:
+    paths:
+      - "profile/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "SECURITY.md"
+      - "CODE_OF_CONDUCT.md"
+      - "LICENSE"
+      - "scripts/**"
+      - ".github/**"
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Validate
-        run: test -s profile/README.md
+        run: node scripts/validate.mjs
